@@ -18,8 +18,7 @@ Family Budget Tracker Website with SQL (Full PWA & Receipt OCR Edition)
 | Student ID | GitHub username | Contribution |
 | --- | --- | --- |
 | 26B033032 | Zhamalidenov Zhenisbek  | Backend (`app.py`), SQLite schema & migrations (`database.sql`), receipt OCR (`receipt_ocr.py`), CSV/JSON financial reports, Telegram 2FA, audit logging, PWA (`manifest.webmanifest`, `sw.js`, `offline.html`), Docker (`Dockerfile`), tests (`tests/`) |
-| 26B033033 | Nurgali Yersultan | Frontend templates & UI (`templates/`, `static/style.css`, `static/app.js`), layout & styling |
-Family & chat features (`templates/family.html`, `templates/chat.html`), testing & documentation (`README.md`)
+| 26B033033 | Nurgali Yersultan | Frontend templates & UI (`templates/`, `static/style.css`, `static/app.js`), layout & styling |Family & chat features (`templates/family.html`, `templates/chat.html`), testing & documentation (`README.md`)
 
  |
 
