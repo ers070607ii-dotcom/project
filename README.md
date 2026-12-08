@@ -8,7 +8,7 @@ Tuesday 17:00–20:00
 26B033032 Zhamalidenov Zhenisbek 
 
 **Team number**
-TODO: add team number
+Team number 15 
 
 **Project name**
 Family Budget Tracker Website with SQL (Full PWA & Receipt OCR Edition)
